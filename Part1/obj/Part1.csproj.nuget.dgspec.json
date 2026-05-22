@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\LENOVO LOQ 15\\Desktop\\Examen\\Part1\\Part1.csproj": {}
+    "C:\\MiRama\\ExamenGrupo3ProG6\\Part1\\Part1.csproj": {}
   },
   "projects": {
-    "C:\\Users\\LENOVO LOQ 15\\Desktop\\Examen\\Part1\\Part1.csproj": {
+    "C:\\MiRama\\ExamenGrupo3ProG6\\Part1\\Part1.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\LENOVO LOQ 15\\Desktop\\Examen\\Part1\\Part1.csproj",
+        "projectUniqueName": "C:\\MiRama\\ExamenGrupo3ProG6\\Part1\\Part1.csproj",
         "projectName": "Part1",
-        "projectPath": "C:\\Users\\LENOVO LOQ 15\\Desktop\\Examen\\Part1\\Part1.csproj",
-        "packagesPath": "C:\\Users\\LENOVO LOQ 15\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\LENOVO LOQ 15\\Desktop\\Examen\\Part1\\obj\\",
+        "projectPath": "C:\\MiRama\\ExamenGrupo3ProG6\\Part1\\Part1.csproj",
+        "packagesPath": "C:\\Users\\moise\\.nuget\\packages\\",
+        "outputPath": "C:\\MiRama\\ExamenGrupo3ProG6\\Part1\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\LENOVO LOQ 15\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\moise\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net10.0"

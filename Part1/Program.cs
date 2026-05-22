@@ -6,11 +6,9 @@
     int contador = 0;
     int opcion;
 
-
-do
-{
-         Console.Clear();
-
+    do
+    {
+        Console.Clear();
 
         Console.WriteLine("===== MENU =====");
         Console.WriteLine("1. Registrar productos");
@@ -20,12 +18,9 @@ do
         Console.WriteLine("5. Mostrar promedio de ventas");
         Console.WriteLine("6. Salir");
 
-
         Console.Write("\nSeleccione una opcion: ");
         opcion = Convert.ToInt32(Console.ReadLine());
 
-
-        // REGISTRAR PRODUCTOS
         if (opcion == 1)
         {
             if (contador < 10)
@@ -33,17 +28,13 @@ do
                 Console.Write("Nombre del producto: ");
                 productos[contador] = Console.ReadLine()!;
 
-
                 Console.Write("Precio: ");
                 precios[contador] = Convert.ToDouble(Console.ReadLine());
-
 
                 Console.Write("Cantidad vendida: ");
                 cantidades[contador] = Convert.ToInt32(Console.ReadLine());
 
-
                 contador++;
-
 
                 Console.WriteLine("\nProducto registrado.");
             }
@@ -53,9 +44,13 @@ do
             }
         }
 
-    Console.WriteLine("\nPresione una tecla para continuar...");
-    Console.ReadKey();
+        else if (opcion == 2)
+        {
+            Console.WriteLine("\nProducto\tPrecio\tCantidad");
 
-} while (opcion != 6);
-
-
+            for (int i = 0; i < contador; i++)
+            {
+                Console.WriteLine(productos[i] + "\t\t" + precios[i] + "\t" + cantidades[i]);
+            }
+        }
+    }
