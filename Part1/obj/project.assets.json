@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\LENOVO LOQ 15\\.nuget\\packages\\": {}
+    "C:\\Users\\Home\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\LENOVO LOQ 15\\Desktop\\Examen\\Part1\\Part1.csproj",
+      "projectUniqueName": "C:\\Users\\Home\\desktop\\ExamenS10\\ExamenGrupo3ProG6\\Part1\\Part1.csproj",
       "projectName": "Part1",
-      "projectPath": "C:\\Users\\LENOVO LOQ 15\\Desktop\\Examen\\Part1\\Part1.csproj",
-      "packagesPath": "C:\\Users\\LENOVO LOQ 15\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\LENOVO LOQ 15\\Desktop\\Examen\\Part1\\obj\\",
+      "projectPath": "C:\\Users\\Home\\desktop\\ExamenS10\\ExamenGrupo3ProG6\\Part1\\Part1.csproj",
+      "packagesPath": "C:\\Users\\Home\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Home\\desktop\\ExamenS10\\ExamenGrupo3ProG6\\Part1\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\LENOVO LOQ 15\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "C:\\Users\\Home\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net10.0"
@@ -65,7 +65,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.203/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",
