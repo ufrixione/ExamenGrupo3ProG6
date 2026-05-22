@@ -12,3 +12,4 @@ C:\Users\LENOVO LOQ 15\Desktop\Examen\Part1\obj\Debug\net10.0\refint\Part1.dll
 C:\Users\LENOVO LOQ 15\Desktop\Examen\Part1\obj\Debug\net10.0\Part1.pdb
 C:\Users\LENOVO LOQ 15\Desktop\Examen\Part1\obj\Debug\net10.0\Part1.genruntimeconfig.cache
 C:\Users\LENOVO LOQ 15\Desktop\Examen\Part1\obj\Debug\net10.0\ref\Part1.dll
+C:\Users\LENOVO LOQ 15\Desktop\Examen\part1\obj\Debug\net10.0\Part1.sourcelink.json
